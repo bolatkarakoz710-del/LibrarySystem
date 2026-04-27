@@ -177,7 +177,7 @@ public class LibraryApp extends JFrame {
         books.add(new Book("Қара сөздер","Абай",2000,200,"images/abai.jpg"));
         books.add(new Book("Абай жолы","Әуезов",2010,500,"images/abai2.jpg"));
         books.add(new Book("War and Peace","Толстой",2005,1200,"images/war.jpg"));
-        books.add(new Book("Оң қол","Мұхтар",2001,76,"images/war.jpg"));
+        books.add(new Book("Оң қол","Мұхтар",2001,76,"images/war1.jpg"));
 
 
 
