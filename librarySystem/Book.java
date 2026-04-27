@@ -1,30 +1,21 @@
 public class Book {
-    private String title;
-    private Author author;
-    private boolean isAvailable = true;
+    String title;
+    String author;
+    int year;
+    int pages;
+    String image;
+    boolean available = true;
 
-    public Book(String title, Author author) {
-        this.title = title;
-        this.author = author;
+    public Book(String t, String a, int y, int p, String img) {
+        title = t;
+        author = a;
+        year = y;
+        pages = p;
+        image = img;
     }
 
-    public String getTitle() {
-        return title;
-    }
-
-    public Author getAuthor() {
-        return author;
-    }
-
-    public boolean isAvailable() {
-        return isAvailable;
-    }
-
-    public void borrow() {
-        isAvailable = false;
-    }
-
-    public void returnBook() {
-        isAvailable = true;
+    public String getInfo() {
+        return title + "\n" + author + "\n" + year + " | " + pages + " бет\n" +
+                (available ? "Қолжетімді" : "Қолжетімсіз");
     }
 }

@@ -1,11 +1,16 @@
-public class User {
-    private String name;
+import java.util.ArrayList;
 
-    public User(String name) {
-        this.name = name;
+public class User {
+    String name;
+    String email;
+    ArrayList<Book> myBooks = new ArrayList<>();
+
+    public User(String n, String e) {
+        name = n;
+        email = e;
     }
 
-    public String getName() {
-        return name;
+    public void addBook(Book b) {
+        myBooks.add(b);
     }
 }
